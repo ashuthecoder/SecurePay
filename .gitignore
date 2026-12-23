@@ -1,0 +1,22 @@
+# Secrets: only .env.example is ever committed
+.env
+.env.*
+!.env.example
+
+# Java and Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+*.class
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Editors and operating systems
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
