@@ -8,7 +8,7 @@ A web app that takes test payments through Stripe, built with security in mind.
 
 | Part | Technology | State |
 | --- | --- | --- |
-| API | Java 21, Spring Boot | Skeleton running |
+| API | Java 25, Spring Boot 4 | Skeleton running |
 | Web app | React, TypeScript, Vite | Skeleton running |
 | Payments | Stripe, test mode only | Planned |
 | Database | PostgreSQL | Container ready, not connected yet |
@@ -18,7 +18,7 @@ A web app that takes test payments through Stripe, built with security in mind.
 
 ## Run it
 
-You need JDK 21 and Node 24.
+You need JDK 25 and Node 24.
 
 **API**, from the `api` folder:
 

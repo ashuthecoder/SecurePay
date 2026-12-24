@@ -4,7 +4,7 @@ Each step ends with something that runs. Commit after every small change and tic
 
 ## Step 0: Run the skeleton
 
-- [ ] Install JDK 21, Node 24, Git and Docker Desktop
+- [ ] Install JDK 25, Node 24 and Git. Docker can wait until step 2
 - [ ] Start the API and open http://localhost:8080/api/status
 - [ ] Start the web app and see "API is running"
 - [ ] Commit the `package-lock.json` file that `npm install` creates, then change `npm install` to `npm ci` in `.github/workflows/ci.yml`
